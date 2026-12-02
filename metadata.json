@@ -1,0 +1,6 @@
+{
+  "name": "KARTAL TİMİ — Taktiksel Özel Harekat FPS",
+  "description": "Ready or Not tarzında gerçekçi grafikli, modüler silah özelleştirmeli, polis/özel harekat/komando sınıflı ve yüksek FPS performanslı 3D taktiksel CQB FPS oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
